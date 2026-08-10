@@ -4,6 +4,8 @@
 
 [![DOI](https://zenodo.org/badge/1321771964.svg)](https://zenodo.org/badge/latestdoi/1321771964)
 
+Part of the [Dual-Rail Carrier Program](https://github.com/ycmath/dual-rail-carrier-program) &mdash; the series hub (map, citation DAG, DOIs, release standards).
+
 *Machine-assisted mathematics with the Lean 4 kernel as the final acceptance
 gate.*
 
