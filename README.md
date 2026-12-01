@@ -2,7 +2,7 @@
 
 **Won Chul Yang** — independent researcher · wcy0969@gmail.com
 
-[![DOI](https://zenodo.org/badge/1321771964.svg)](https://zenodo.org/badge/latestdoi/1321771964)
+DOI: [10.5281/zenodo.21774597](https://doi.org/10.5281/zenodo.21774597)
 
 Part of the [Dual-Rail Carrier Program](https://github.com/ycmath/dual-rail-carrier-program) &mdash; the series hub (map, citation DAG, DOIs, release standards).
 
